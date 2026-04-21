@@ -1,6 +1,3 @@
-# dockerfile untuk bikin container
-# kumpulan perintah untuk terminal
-
 FROM python:3.12-slim
 
 WORKDIR /app
